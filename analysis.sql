@@ -1,4 +1,3 @@
-
 -- 1. Overall performance
 SELECT COUNT(DISTINCT OrderID) AS total_orders,
        COUNT(DISTINCT CustomerID) AS unique_customers,
