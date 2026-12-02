@@ -1,4 +1,3 @@
--- Run these queries against the sales table in ecommerce_sales.db.
 
 -- 1. Overall performance
 SELECT COUNT(DISTINCT OrderID) AS total_orders,
